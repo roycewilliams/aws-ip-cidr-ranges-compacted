@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796369825",
-  "createDate": "2026-12-04-07-37-05",
+  "syncToken": "1796446993",
+  "createDate": "2026-12-05-05-03-13",
   "prefixes": [
     {
       "ip_prefix": "1.178.1.0/24",
@@ -163,12 +163,6 @@
       "region": "GLOBAL",
       "service": "AMAZON",
       "network_border_group": "GLOBAL"
-    },
-    {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "other",
-      "service": "OTHER",
-      "network_border_group": "other"
     },
     {
       "ip_prefix": "1.178.88.0/24",
@@ -1948,6 +1942,12 @@
     },
     {
       "ip_prefix": "3.45.128.0/20",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "3.45.144.0/20",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -6129,6 +6129,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "ip_prefix": "15.248.192.0/31",
+      "region": "us-south-1",
+      "service": "AMAZON",
+      "network_border_group": "us-south-1"
+    },
+    {
       "ip_prefix": "15.248.193.0/31",
       "region": "eu-central-1",
       "service": "AMAZON",
@@ -9369,10 +9375,10 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "51.0.249.0/24",
-      "region": "eusc-de-east-1",
-      "service": "AMAZON",
-      "network_border_group": "eusc-de-east-1"
+      "ip_prefix": "51.0.248.0/23",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
     },
     {
       "ip_prefix": "51.0.250.0/30",
@@ -15700,6 +15706,12 @@
     },
     {
       "ip_prefix": "64.113.192.0/22",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "64.113.200.0/21",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -34296,6 +34308,12 @@
     },
     {
       "ipv6_prefix": "2600:f0fb:c808::/48",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c809::/48",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
