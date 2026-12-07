@@ -1,15 +1,15 @@
 # AWS IP Ranges - Merged (Metadata Preserved)
-# Generated: 2026-12-06 10:05:42 UTC
+# Generated: 2026-12-07 10:06:21 UTC
 # Source: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Creation Date: 2026-12-06-07-17-05
-# Sync Token: 1796541425
+# Creation Date: 2026-12-07-08-01-58
+# Sync Token: 1796630518
 #
 # Statistics:
-# Total CIDR blocks: 6631
-# IPv4 blocks: 3730
-# IPv6 blocks: 2901
+# Total CIDR blocks: 6636
+# IPv4 blocks: 3732
+# IPv6 blocks: 2904
 #
-# ========== IPv4 Prefixes (3730 entries) ==========
+# ========== IPv4 Prefixes (3732 entries) ==========
 #
 1.178.1.0/24
 1.178.4.0/23
@@ -1479,6 +1479,8 @@
 40.163.3.0/24
 40.163.4.0/24
 40.163.5.0/24
+40.163.6.0/24
+40.163.7.0/24
 40.164.0.0/14
 40.168.224.0/21
 40.168.255.0/24
@@ -3742,7 +3744,7 @@
 216.244.40.0/21
 216.244.48.0/20
 
-# ========== IPv6 Prefixes (2901 entries) ==========
+# ========== IPv6 Prefixes (2904 entries) ==========
 #
 2001:3fc0:800::/40
 2001:3fc1:4000::/36
@@ -5724,6 +5726,9 @@
 2600:f0fb:c006::/48
 2600:f0fb:c007::/48
 2600:f0fb:c008::/48
+2600:f0fb:c009::/48
+2600:f0fb:c00a::/48
+2600:f0fb:c00b::/48
 2600:f0fb:c0ff::/56
 2600:f0fb:c800::/47
 2600:f0fb:c802::/48
