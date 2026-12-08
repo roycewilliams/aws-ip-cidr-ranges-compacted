@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796630518",
-  "createDate": "2026-12-07-08-01-58",
+  "syncToken": "1796714825",
+  "createDate": "2026-12-08-07-27-05",
   "prefixes": [
     {
       "ip_prefix": "1.178.1.0/24",
@@ -2697,12 +2697,6 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "16.21.96.0/20",
-      "region": "other",
-      "service": "OTHER",
-      "network_border_group": "other"
-    },
-    {
       "ip_prefix": "16.22.0.0/15",
       "region": "other",
       "service": "OTHER",
@@ -4089,7 +4083,13 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "51.0.248.0/23",
+      "ip_prefix": "51.0.248.0/31",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "51.0.249.0/24",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -7672,6 +7672,12 @@
     },
     {
       "ip_prefix": "64.187.128.0/20",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "64.190.112.0/24",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -19883,6 +19889,12 @@
       "network_border_group": "other"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c00c::/48",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
       "ipv6_prefix": "2600:f0fb:c0ff::/56",
       "region": "other",
       "service": "OTHER",
@@ -21828,6 +21840,12 @@
     },
     {
       "ipv6_prefix": "2620:107:4000:8800::/54",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ipv6_prefix": "2620:107:4000:8c00::/56",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
