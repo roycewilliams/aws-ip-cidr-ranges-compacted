@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797211625",
-  "createDate": "2026-12-14-01-27-05",
+  "syncToken": "1797318425",
+  "createDate": "2026-12-15-07-07-05",
   "prefixes": [
     {
       "ip_prefix": "1.178.1.0/24",
@@ -34,6 +34,12 @@
     },
     {
       "ip_prefix": "1.178.72.0/21",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "1.178.86.0/24",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -2427,6 +2433,12 @@
       "network_border_group": "other"
     },
     {
+      "ip_prefix": "15.248.192.4/31",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
       "ip_prefix": "15.248.193.0/31",
       "region": "other",
       "service": "OTHER",
@@ -2673,7 +2685,13 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "16.15.128.0/21",
+      "ip_prefix": "16.15.128.0/20",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "16.15.144.0/22",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
