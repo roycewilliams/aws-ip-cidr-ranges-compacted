@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797318425",
-  "createDate": "2026-12-15-07-07-05",
+  "syncToken": "1797404825",
+  "createDate": "2026-12-16-07-07-05",
   "prefixes": [
     {
       "ip_prefix": "1.178.1.0/24",
@@ -531,13 +531,13 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "3.33.0.0/23",
+      "ip_prefix": "3.33.0.0/22",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "3.33.2.0/24",
+      "ip_prefix": "3.33.4.0/24",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -3405,13 +3405,13 @@
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "35.34.104.0/23",
+      "ip_prefix": "35.34.104.0/22",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
     },
     {
-      "ip_prefix": "35.34.106.0/24",
+      "ip_prefix": "35.34.108.0/24",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -7942,6 +7942,12 @@
     },
     {
       "ip_prefix": "69.107.13.128/27",
+      "region": "other",
+      "service": "OTHER",
+      "network_border_group": "other"
+    },
+    {
+      "ip_prefix": "69.107.13.192/27",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
@@ -14915,7 +14921,7 @@
       "network_border_group": "other"
     },
     {
-      "ipv6_prefix": "2600:1f01:4950::/46",
+      "ipv6_prefix": "2600:1f01:4950::/45",
       "region": "other",
       "service": "OTHER",
       "network_border_group": "other"
