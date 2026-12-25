@@ -1,8 +1,8 @@
 # AWS IP Ranges - Merged (Metadata Preserved)
-# Generated: 2026-12-24 10:05:09 UTC
+# Generated: 2026-12-25 10:06:02 UTC
 # Source: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Creation Date: 2026-12-24-07-57-05
-# Sync Token: 1798099025
+# Creation Date: 2026-12-25-07-57-05
+# Sync Token: 1798185425
 #
 # Statistics:
 # Total CIDR blocks: 6661
