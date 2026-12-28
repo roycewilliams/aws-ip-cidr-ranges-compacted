@@ -1,8 +1,8 @@
 # AWS IP Ranges - Compacted
-# Generated: 2026-12-27 10:03:49 UTC
+# Generated: 2026-12-28 10:04:24 UTC
 # Source: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Creation Date: 2026-12-27-01-17-05
-# Sync Token: 1798334225
+# Creation Date: 2026-12-27-20-37-06
+# Sync Token: 1798403826
 #
 # Statistics:
 # Total CIDR blocks: 4139
