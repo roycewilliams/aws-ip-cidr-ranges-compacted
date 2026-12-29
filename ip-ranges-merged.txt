@@ -1,15 +1,15 @@
 # AWS IP Ranges - Merged (Metadata Preserved)
-# Generated: 2026-12-28 10:05:27 UTC
+# Generated: 2026-12-29 10:05:17 UTC
 # Source: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Creation Date: 2026-12-27-20-37-06
-# Sync Token: 1798403826
+# Creation Date: 2026-12-29-06-07-05
+# Sync Token: 1798524425
 #
 # Statistics:
-# Total CIDR blocks: 6660
-# IPv4 blocks: 3747
-# IPv6 blocks: 2913
+# Total CIDR blocks: 6664
+# IPv4 blocks: 3749
+# IPv6 blocks: 2915
 #
-# ========== IPv4 Prefixes (3747 entries) ==========
+# ========== IPv4 Prefixes (3749 entries) ==========
 #
 1.178.1.0/24
 1.178.4.0/23
@@ -1187,6 +1187,8 @@
 16.214.48.0/22
 16.214.52.0/22
 16.214.56.0/22
+16.214.60.0/22
+16.214.64.0/22
 18.34.0.0/19
 18.34.48.0/20
 18.34.72.0/21
@@ -3759,7 +3761,7 @@
 216.244.40.0/21
 216.244.48.0/20
 
-# ========== IPv6 Prefixes (2913 entries) ==========
+# ========== IPv6 Prefixes (2915 entries) ==========
 #
 2001:3fc0:800::/40
 2001:3fc1:4000::/36
@@ -3798,7 +3800,9 @@
 2001:3fc7:a800::/40
 2001:3fc7:c800::/40
 2001:3fc7:e800::/40
+2001:3fc7:f200::/40
 2001:3fc7:f400::/40
+2001:3fc7:f600::/40
 2001:3fc7:f800::/40
 2400:6500:0:3::/64
 2400:6500:0:9::1/128
