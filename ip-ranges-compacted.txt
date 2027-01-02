@@ -1,15 +1,15 @@
 # AWS IP Ranges - Compacted
-# Generated: 2027-01-01 10:04:09 UTC
+# Generated: 2027-01-02 10:03:52 UTC
 # Source: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Creation Date: 2027-01-01-05-57-05
-# Sync Token: 1798783025
+# Creation Date: 2027-01-02-07-47-05
+# Sync Token: 1798876025
 #
 # Statistics:
-# Total CIDR blocks: 4154
-# IPv4 blocks: 1771
+# Total CIDR blocks: 4155
+# IPv4 blocks: 1772
 # IPv6 blocks: 2383
 #
-# ========== IPv4 Prefixes (1771 entries) ==========
+# ========== IPv4 Prefixes (1772 entries) ==========
 #
 1.178.1.0/24
 1.178.4.0/22
@@ -17,6 +17,7 @@
 1.178.16.0/20
 1.178.64.0/23
 1.178.72.0/21
+1.178.86.0/24
 1.178.88.0/21
 1.178.100.0/22
 1.178.172.0/23
